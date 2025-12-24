@@ -1,0 +1,76 @@
+## Visual Studio / .NET
+/.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.pidb
+*.opendb
+bin/
+obj/
+**/bin/
+**/obj/
+project.lock.json
+project.fragment.lock.json
+*.nupkg
+.nuget/
+artifacts/
+TestResults/
+publish/
+*.db
+*.db-shm
+*.db-wal
+
+## ASP.NET Core
+wwwroot/lib/
+
+## Entity Framework / Migrations helper files
+*.Snapshot
+
+## User secrets
+secrets.json
+secrets.user
+
+## Rider / IDE
+.idea/
+.vscode/
+
+## Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json.tsbak
+
+## Vite / build
+/dist/
+/build/
+/.cache/
+.vite/
+/.turbo/
+
+## Environment
+.env
+.env.*.local
+.env.local
+
+## Logs
+logs/
+*.log
+pids/
+*.pid
+
+## Test coverage
+coverage/
+coverage-final.json
+*.lcov
+
+## OS files
+.DS_Store
+Thumbs.db
+
+## Misc
+*.seed
+npm-debug.log*

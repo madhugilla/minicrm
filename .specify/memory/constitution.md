@@ -1,50 +1,45 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report
+
+- Version change: N/A → 0.1.0
+- Modified principles: (added) Learning-First → Minimal Viable Modules → Test-First → Data Contracts → Simple & Documented
+- Added sections: Scope & Technology
+- Removed sections: none
+- Templates requiring updates: .specify/templates/plan-template.md ✅ updated
+- Templates requiring manual review: .specify/templates/spec-template.md ⚠ pending, .specify/templates/tasks-template.md ⚠ pending
+- Follow-up TODOs: RATIFICATION_DATE (deferred)
+-->
+
+# MiniCRM Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### 1. Learning-First (MUST)
+The project exists primarily as a learning vehicle. Design decisions MUST prioritize clarity, pedagogy, and discoverability over premature optimization. Examples: prefer explicit code over clever one-liners; keep modules small and documented.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### 2. Minimal Viable Modules (MUST)
+Functionality is split into minimal, focused modules: `customers`, `orders`, and `invoices`. Each module MUST provide a clear, testable public surface and be independently runnable for demos and exercises.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### 3. Test-First (SHOULD)
+Tests are integral to learning. Unit tests for core logic and simple integration tests for module interactions SHOULD be provided. Tests help learners understand behavior and verify changes — write tests before refactoring when feasible.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### 4. Explicit Data Contracts (MUST)
+Define clear, language-agnostic data contracts for entities (Customer, Order, Invoice). Contracts MUST include primary identifiers, required fields, relations, and example payloads to reduce ambiguity for learners and exercises.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### 5. Simple & Documented (MUST)
+Keep APIs and implementations simple. Every public function, endpoint, and data model MUST include a short README or docstring describing intent, inputs, outputs, and a minimal example. Complexity needs written justification.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+## Scope & Technology
+This constitution targets a lightweight, educational mini CRM featuring three modules: `customers`, `orders`, `invoices`. The project is intentionally framework-agnostic; implementers MAY choose a simple stack (e.g., Python + FastAPI or Node + Express). The constitution requires documentation, tests, and clear data contracts, not a specific technology.
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+## Development Workflow
+- Small incremental commits with descriptive messages.
+- Feature branches for non-trivial changes; PRs MUST reference the relevant spec or task.
+- Pull requests MUST include: summary of change, tests (or explanation why not), and any migration steps for changed contracts.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
+- Amendments to this constitution require a documented rationale and a version bump following semantic rules outlined below.
+- Non-trivial contract changes MUST include a migration note and example transformations.
+- Project maintainers MUST ensure examples and quickstarts remain working when making changes.
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
-
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 0.1.0 | **Ratified**: TODO(RATIFICATION_DATE) | **Last Amended**: 2025-12-24

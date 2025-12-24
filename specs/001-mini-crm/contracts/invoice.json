@@ -1,0 +1,9 @@
+{
+    "id": "inv-0001-0000-4000-8000-000000000001",
+    "order_id": "o1b2c3d4-0000-4000-8000-000000000001",
+    "invoice_number": "INV-0001",
+    "amount_due": 25.0,
+    "status": "unpaid",
+    "issued_at": "2025-12-24T12:06:00Z",
+    "paid_at": null
+}
